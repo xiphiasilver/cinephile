@@ -1,5 +1,11 @@
 [
-
+    {
+        "title": "경주기행",
+        "poster": "https://m.media-amazon.com/images/M/MV5BYzhmYjI4ZWYtNzlkOC00MmFkLTk4OGYtYWNjYjNmNjI2ODFlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "rating": 3,
+        "date": "2026-12-06",
+        "review": "무거운 소재와 개그가 잘 어울려졌는지는 잘 모르겠다."
+    },
     {
         "title": "와일드 호스 나인",
         "poster": "https://m.media-amazon.com/images/M/MV5BZDFmYTlmMjEtNzJkNS00YmQyLWJiZTgtNDM0MGNiZTkyN2NiXkEyXkFqcGc@._V1_FMjpg_UX1007_.jpg",
